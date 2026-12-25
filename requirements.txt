@@ -1,0 +1,1 @@
+# No extra third-party dependencies required beyond ComfyUI's built-in Python/PyTorch runtime.

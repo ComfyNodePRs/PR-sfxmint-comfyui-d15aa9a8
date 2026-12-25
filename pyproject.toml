@@ -1,0 +1,17 @@
+[project]
+name = "sfxmint-comfyui"
+description = "Official SFXMint audio nodes for ComfyUI: keyless search across 12,400+ CC0 1.0 sound effects and 532 seamless looping BGM tracks, plus AI SFX, looping BGM, and locked-voice generation."
+version = "0.1.0"
+license = { file = "LICENSE" }
+readme = "README.md"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/sfxmint/sfxmint-comfyui"
+Homepage = "https://sfxmint.com"
+Documentation = "https://sfxmint.com/api/docs"
+
+[tool.comfy]
+PublisherId = "sfxmint"
+DisplayName = "SFXMint Audio"
+Icon = ""
